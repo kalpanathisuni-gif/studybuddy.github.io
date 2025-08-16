@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>Study Tips - Study Buddy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f6ff;
+      color: #333;
+    }
+
+    header {
+      background: #b39ddb;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .tips-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .tip-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .tip-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #7e57c2;
+    }
+
+    .tip-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #512da8;
+    }
+
+    .tip-desc {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ede7f6;
+      color: #777;
+      font-size: 0.9rem;
+    }
+	a{
+font-weight:bold;
+font-size:20px;
+ }
+nav {
+display: flex;
+gap: 30px;
+background-color:transparent;
+padding: 15px 30px;
+border-radius: 10px;
+justify-content: flex-end;
+}
+nav a {
+color: white;
+text-decoration: none;
+padding: 10px 20px;
+border-radius: 5px;
+background-color: #512da8;
+}
+nav a:hover {
+background-color: #555;
+transform: scale(1.05);
+}
+ 
+  </style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="aboutusgroupwork.html">About Us</a>
+    <a href="studytipsgroupwork.html">Study Tips</a>
+  </nav>
+  <header>
+    <h1>Study Tips</h1>
+    <p>Smart habits. Better focus. Big results.</p>
+  </header>
+
+  <section class="tips-container">
+    <div class="tip-card">
+      <div class="tip-icon">🧠</div>
+      <div class="tip-title">Active Recall</div>
+      <div class="tip-desc">Instead of rereading, quiz yourself regularly. It helps to strengthen memory connections.</div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">⏰</div>
+      <div class="tip-title">Pomodoro Technique</div>
+      <div class="tip-desc">Study for 25 minutes, then take a 5-minute break. It boosts productivity and reduces burnout.</div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">📒</div>
+      <div class="tip-title">Make Study Notes</div>
+      <div class="tip-desc">Write down summaries in your own words. It helps with understanding and long-term memory.</div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">🌙</div>
+      <div class="tip-title">Get Enough Sleep</div>
+      <div class="tip-desc">A well-rested brain is more focused and alert. Don’t skip sleep to cram.</div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">📚</div>
+      <div class="tip-title">Teach Others</div>
+      <div class="tip-desc">If you can explain it, you really understand it. Teaching is a powerful learning tool.</div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-icon">🎯</div>
+      <div class="tip-title">Set Clear Goals</div>
+      <div class="tip-desc">Break your goals into smaller tasks. Clear goals help you stay organized and motivated.</div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Study Buddy | Designed to help you shine!
+  </footer>
+
+</body>
+</html>

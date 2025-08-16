@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Study Buddy - Login & Sign Up</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #a06cd5, #cbb4d4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 24px;
+      color: #1c1c1c;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .form-section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #a06cd5;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #a06cd5;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #8b5dc9;
+    }
+
+    hr {
+      margin: 30px 0;
+      border: 1px solid #eee;
+    }
+   
+  
+  </style>
+</head>
+<body>
+  
+<div class="container"><br/><br/><br/>
+  <div class="logo"><u>Study Buddy</u></div>
+
+ 
+  <div class="form-section">
+    <h2>Login</h2>
+    <form action="groupworktasksheet.html" method="get">
+  <input type="email" placeholder="Email" name="email" required />
+  <input type="password" placeholder="Password" name="password" required />
+  <button type="submit">Log in</button>
+</form>
+  </div>
+
+  <hr>
+
+  <div class="form-section">
+    <h2>Sign Up</h2>
+    <form action="groupworktasksheet.html" method="post">
+      <input type="text" placeholder="Full Name" name="fullname" required />
+      <input type="email" placeholder="Email" name="email" required />
+      <input type="password" placeholder="Password" name="password" required />
+      <input type="password" placeholder="Confirm Password" name="confirm" required />
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+</div>
+</body>
+</html>
